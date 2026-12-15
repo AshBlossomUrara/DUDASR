@@ -4,7 +4,9 @@ DUDASR is a two-stage method for real-world single-image super-resolution from u
 
 ## Stage 1 · Degradation learning
 
-The domain-adaptive downsampling network predicts an LR mean and estimates degradation uncertainty. The method uses these estimates to sample multiple LR candidates for each HR image. This repository contains the first-stage training and export code in [DADN](DADN/). [USR-DU reference](https://github.com/QianNing0/USR-DU)
+The domain-adaptive downsampling network predicts a low-resolution (LR) mean and estimates degradation uncertainty. **Degradation uncertainty-guided contrastive learning (DUCL)** uses pixel- and feature-domain uncertainty to weight negative similarities when learning degradation representations. **Domain adaptation** combines maximum mean discrepancy (MMD) and adversarial training to align generated LR images with the real LR distribution. The predicted mean and pixel-domain uncertainty are then used to sample multiple LR candidates for each source HR image.
+
+The first-stage training and export code is available in [DADN](DADN/). [USR-DU reference](https://github.com/QianNing0/USR-DU)
 
 ## Stage 2 · Super-resolution
 
