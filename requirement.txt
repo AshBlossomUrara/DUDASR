@@ -1,0 +1,12 @@
+imageio
+lpips
+matplotlib
+numpy
+pillow
+git+https://github.com/fbcotter/pytorch_wavelets.git
+pywavelets
+pyyaml
+scipy
+tensorboard
+tensorboardx
+tqdm
